@@ -7,6 +7,6 @@ Example: If you want to find a button with label 'Submit' but has span control i
 
 Solution: `//button/span[contains(text(),'Submit')]`
 
-Example: If you want to find a button with id 'Submit' but has span control inside.
+Example: If you want to find a button but has span control inside  with id 'Submit'.
 
 Solution: `//button/span[contains(@id,'Submit')]`
