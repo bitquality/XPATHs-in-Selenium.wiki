@@ -1,4 +1,4 @@
-                Basic
+Basic
 Expression	Description
 nodename	Selects all child nodes of the named node
 /	Selects from the root node
